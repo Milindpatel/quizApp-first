@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz Application</title>
+  <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+  <header class="title"><h1>Quiz Application</h1></header>
+
+  <main>
+    <section id="start" class="card">
+      <h2>Pick a quiz</h2>
+      <p>10 random questions. Get 8 right to pass.</p>
+      <form id="start-form">
+        <label for="name">Your name (optional)</label>
+        <input id="name" name="name" autocomplete="given-name" maxlength="50">
+        <div class="buttons">
+          <button type="submit" value="js">JavaScript</button>
+          <button type="submit" value="css">CSS</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="quiz" class="card" hidden>
+      <p id="progress" class="muted"></p>
+      <form id="quiz-form">
+        <fieldset>
+          <legend id="question"></legend>
+          <div id="options"></div>
+        </fieldset>
+        <button type="submit" id="next">Next</button>
+      </form>
+    </section>
+
+    <section id="result" class="card" hidden>
+      <p id="result-text" role="status"></p>
+      <div class="buttons">
+        <button type="button" id="again">Try again</button>
+        <button type="button" id="home" class="secondary">Choose another quiz</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; Oxygen (Milind Patel)</footer>
+
+  <script src="questions.js"></script>
+  <script src="quiz-logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
